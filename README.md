@@ -15,7 +15,7 @@ Outputs from the course Google Cybersecurity
 * Diagram template
 * File permissions in Linux
 * Final report
-* Home asset inventory.xlsx
+* Home asset inventory
 * Incident handler's journal
 * Incident report analysis
 * Parking lot USB exercise
