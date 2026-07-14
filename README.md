@@ -4,25 +4,30 @@ Outputs from the course Google Cybersecurity
 
 # Contents
 
-* Access control worksheet
-* Activity Template Data leak worksheet
-* Alert ticket
-* Algorithm for file updates in Python
+## Activities
+
+* Analysis of network hardening
+* Analyze network attacks
+* Analyze network layer communication
+* Apply OS hardening techniques
+* Apply the PASTA threat model framework
+* Classify the assets connected to a home network
+* Determine appropriate data handling practices
+* Explore cybersecurity organizations
+* Identify the attack vectors of a USB drive
+* Improve authentication, authorization, and accounting for a small business
+* Investigate a suspicious file hash
+* Research network protocol analyzers
+* Review a final report
+* Score risks based on their likelihood and severity
+* Use a playbook to respond to a phishing incident
+
+## Portfolio Activities
+
+* Analyze a vulnerable system for a small business
 * Apply filters to SQL queries
-* Controls and compliance checklist
-* Cybersecurity incident report network traffic analysis
-* Cybersecurity incident report
-* Diagram template
-* File permissions in Linux
-* Final report
-* Home asset inventory
-* Incident handler's journal
-* Incident report analysis
-* Parking lot USB exercise
-* PASTA worksheet
-* Pyramid of Pain
-* Risk register
-* Security incident report template
-* Security organization worksheet
-* Security risk assessment report
-* Vulnerability assessment report
+* Conduct a security audit
+* Document an incident with an incident handler_s journal
+* Update a file through a Python algorithm
+* Use Linux commands to manage file permissions
+* Use the NIST cybersecurity framework to respond to a security incident
