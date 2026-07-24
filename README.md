@@ -2,6 +2,8 @@
 
 Outputs from the course Google Cybersecurity
 
+[Google Drive Link](https://drive.google.com/drive/folders/1GlY7J9_rkMYId1tAXOV0tPn2pfzMAcEe?usp=sharing)
+
 # Contents
 
 ## Activities
@@ -27,7 +29,7 @@ Outputs from the course Google Cybersecurity
 * Analyze a vulnerable system for a small business
 * Apply filters to SQL queries
 * Conduct a security audit
-* Document an incident with an incident handler_s journal
+* Document an incident with an incident handler's journal
 * Update a file through a Python algorithm
 * Use Linux commands to manage file permissions
 * Use the NIST cybersecurity framework to respond to a security incident
